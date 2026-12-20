@@ -6,6 +6,8 @@ Gulpy's vision is to make self-hosted email accessible to individuals, families,
 
 **Round 1 status:** The submitted **UGREEN Uliya Skill 0.1.1 is a mail-server planning and readiness Skill**, not a live mail-server installer. It helps you inventory independent email accounts, calculate storage allocations, review approved NAS documents, create a setup plan, and verify a saved report. It does **not** yet create accounts, configure DNS, start an email server, or test email delivery.
 
+**[Get the reviewed Round 1 Skill](#get-the-skill)**
+
 <br />
 
 ## Contents
